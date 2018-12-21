@@ -2,6 +2,10 @@
 
 ## 概要
 - [Z80 CPUボード(KZ80-CPUB)](https://github.com/kuninet/Z80_CPUB/wiki)や[SBC8080 CPUルーズキット](https://vintagechips.wordpress.com/2018/06/24/sbc8080-cpu%E3%83%AB%E3%83%BC%E3%82%BA%E3%82%AD%E3%83%83%E3%83%88/)と組み合わせて使用できる FM音源 YM2151 ボードです。
+- 本基板は以下の組み合わせで動作可能です。
+  - ArduinoUNO + KZ80-YM2151
+  - SBC8080/8005 or KZ80-CPUB + KZ80-IOB <--[Arduino端子]--> KZ80-YM2151
+  - SBC8080/8005 or KZ80-CPUB <--[SBC8080バス(40pin)]-->  KZ80-YM2151
 
 ## 部品組み付け例
 - 部品組み付け例の写真はこちらです。
