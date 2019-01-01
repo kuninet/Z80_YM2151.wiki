@@ -7,6 +7,10 @@
   - SBC8080/8005 or KZ80-CPUB + KZ80-IOB <--[Arduino端子]--> KZ80-YM2151
   - SBC8080/8005 or KZ80-CPUB <--[SBC8080バス(40pin)]-->  KZ80-YM2151
 
+## KiCADデータ、基板製造データについて
+- KiCADデータ、基板製造データはこちらです。
+  - https://github.com/kuninet/Z80_YM2151/tree/master/KiCAD
+
 ## 部品組み付け例
 - 部品組み付け例の写真はこちらです。
 
