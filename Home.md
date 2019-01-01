@@ -73,4 +73,5 @@
   - AJ-1780のフットプリントを使用しています。たぶんこれしか合うものがないです。
 
 ## 参考URL
-- xxxx
+- KZ80-YM2151 FM音源ボード (BLOG記事)
+  - https://kuninet.wordpress.com/2019/01/01/kz80-ym2151-fm%e9%9f%b3%e6%ba%90%e3%83%9c%e3%83%bc%e3%83%89/
