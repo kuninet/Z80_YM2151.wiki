@@ -66,7 +66,7 @@
   - [https://github.com/kuninet/Z80_YM2151/blob/master/KiCAD/YM2151.ods](https://github.com/kuninet/Z80_YM2151/blob/master/KiCAD/YM2151.ods)
 - FM音源(YM2151)、DAC(YM3012)
   - 国内では入手が難しいと思いますが....頑張ってください。
-- 水晶発振器
+- 水晶発振器 3.579545MHz
   - キャンタイプ(DIP14幅)に合わせてあります。
   - 実装時に極性に十分注意してください。
   - 違うタイプを使用する場合は適宜 変換基盤を作ってください。
